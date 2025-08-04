@@ -1,0 +1,9 @@
+MOV R7,#0FH
+MOV A,R7
+MOV R1, #0AH
+ORL A,R1
+//MOV R0, #40H
+//MOV @R0,A
+L1 : SJMP L1
+END
+	

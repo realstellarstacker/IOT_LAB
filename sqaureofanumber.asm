@@ -1,0 +1,8 @@
+MOV r0, #02H
+MOV A,r0
+MOV B,A
+MUL AB
+MOV r1,A
+MOV A,B
+MOV r2,A
+END
